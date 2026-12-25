@@ -1,0 +1,23 @@
+{
+  "total_samples": 1500,
+  "train_samples": 1200,
+  "test_samples": 300,
+  "samples_per_class": 300,
+  "sampling_rate_hz": 1000,
+  "duration_s": 1.0,
+  "noise_std": 0.3,
+  "stft_nperseg": 128,
+  "spectrogram_shape": [
+    65,
+    17,
+    1
+  ],
+  "global_max": 0.9298728704452515,
+  "classes": [
+    "Harmonics",
+    "Normal",
+    "Sag",
+    "Swell",
+    "Transient"
+  ]
+}
